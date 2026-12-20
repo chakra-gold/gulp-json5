@@ -1,3 +1,17 @@
+# gulp-json5
+
+A gulp plugin to convert [JSON5](http://json5.org/) files to JSON.
+
+## Recap (2014–2023)
+
+- **Aug 2014:** first release (0.0.1, then 0.0.2 with a new package description): the plugin, the `beautify`
+  option and a working example in `example/`.
+- **2015–2016:** two community pull requests merged: output paths follow the input glob (PR #1) and `json5` is
+  required in lower case, so the plugin works on case-sensitive file systems (PR #4).
+- **Sep 2023:** README license line updated. Kept as an archive of old work.
+- Still open: PR #2 (better error messages) and PR #7 (output strict JSON).
+
+**Status:** inactive, no commits since 29 Sep 2023. History in [`CHANGELOG.md`](CHANGELOG.md).
 
 ## Information
 
@@ -15,7 +29,7 @@
 </tr>
 </table>
 
-## Installion
+## Installation
 
 ```
 npm install --save-dev gulp-json5
@@ -37,7 +51,7 @@ gulp.task('default', function() {
 
 ```
 
-#### You can view more examples in the [example folder](https://github.com/nechtan/gulp-json5/tree/master/examples).
+#### You can view more examples in the [example folder](example/).
 
 ### Options
 * `beautify` - Causes the resulting file to be pretty-printed.
